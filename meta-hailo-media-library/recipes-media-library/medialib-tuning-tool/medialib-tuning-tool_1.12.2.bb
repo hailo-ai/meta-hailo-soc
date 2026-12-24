@@ -3,8 +3,8 @@ DESCRIPTION = "Tunning tool for the vision pipeline."
 LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/Proprietary;md5=0557f9d92cf58f2ccdd50f62f8ac0b28"
 
-SRC_URI = "https://hailo-hailort.s3.eu-west-2.amazonaws.com/CrossProducts/1.12.1/tuning-tool.tar.gz"
-SRC_URI[sha256sum] = "a0c42e789ad4c642fbe50fa39a1ef6a2a075c869dc595d0d5ff3d169757687e6"
+SRC_URI = "https://hailo-hailort.s3.eu-west-2.amazonaws.com/CrossProducts/1.12.2/tuning-tool.tar.gz"
+SRC_URI[sha256sum] = "9e98dc6846b23d82824d47637843601bc421d7fd0b6bc35167959684fb27fb07"
 
 ROOTFS_CONFIGS_DIR = "${D}/usr/bin/hailo"
 

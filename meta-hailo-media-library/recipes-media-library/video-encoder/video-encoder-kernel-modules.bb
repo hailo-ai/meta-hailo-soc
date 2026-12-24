@@ -4,9 +4,9 @@ LIC_FILES_CHKSUM = "file://${S}/software/linux_reference/kernel_module/LICENSE;m
 
 inherit module
 
-VIDEO_ENCODER_BRANCH = "1.12.1"
+VIDEO_ENCODER_BRANCH = "1.12.2"
 
-SRCREV = "d166e9fb686723de76dda01176d8c4a97de8aab2"
+SRCREV = "5399253d60f8ee582372086bcd4b46b2d86c5a2b"
 SRC_URI = "git://git@github.com/hailo-ai/hailo-imaging.git;protocol=https;branch=${VIDEO_ENCODER_BRANCH}"
 
 # Source code

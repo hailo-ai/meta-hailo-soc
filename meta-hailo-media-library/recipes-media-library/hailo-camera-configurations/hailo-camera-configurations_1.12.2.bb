@@ -4,8 +4,8 @@ DESCRIPTION = "Configuration files for Hailo camera imaging pipeline including s
 LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/Proprietary;md5=0557f9d92cf58f2ccdd50f62f8ac0b28"
 
-SRC_URI = "git://git@github.com/hailo-ai/hailo-camera-configurations.git;protocol=https;branch=1.12.1"
-SRCREV = "de7e15089e11fef10f9df855b55cfa2bdea4122e"
+SRC_URI = "git://git@github.com/hailo-ai/hailo-camera-configurations.git;protocol=https;branch=1.12.2"
+SRCREV = "1035b92cb7f57387637b4a7d5d9879e8fc3d8332"
 
 S = "${WORKDIR}/git"
 
